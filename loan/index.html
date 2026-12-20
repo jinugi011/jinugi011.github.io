@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대출이자계산기</title>
+<meta name="description" content="월 상환금과 총이자를 계산하고 대출을 비교하는 앱">
+<meta property="og:title" content="대출이자계산기">
+<meta property="og:description" content="월 상환금과 총이자를 계산하고 대출을 비교하는 앱">
+<meta property="og:image" content="https://jinugi011.github.io/loan/img/icon.png">
+<link rel="icon" href="/loan/img/icon.png">
+<style>
+  body { margin: 0; font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; background: #E6F4F4; color: #1F3436; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 28px; line-height: 1.3; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 26px 0 6px; }
+  p.sub { color: #4C6467; margin: 0 0 24px; }
+  a { color: #0B6B6B; }
+  .card { background: #FFFFFF; border-radius: 16px; padding: 8px 24px 20px; margin-bottom: 24px; }
+  .hero { display: flex; gap: 20px; align-items: center; margin-bottom: 28px; }
+  .hero img { width: 104px; height: 104px; border-radius: 23px; }
+  .hero p { margin: 0; color: #4C6467; }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0 0 28px; }
+  figure { margin: 0; }
+  figure img { width: 100%; height: auto; border-radius: 14px; display: block; }
+  figcaption { font-size: 14px; color: #4C6467; margin-top: 6px; }
+  .note { color: #4C6467; font-size: 15px; }
+  @media (max-width: 480px) { .shots { gap: 8px; } .hero img { width: 80px; height: 80px; border-radius: 18px; } }
+  footer { color: #4C6467; font-size: 15px; } footer a { margin-right: 14px; }
+</style>
+</head>
+<body>
+<main>
+<div class="hero"><img src="img/icon.png" alt="대출이자계산기 아이콘"><div><h1>대출이자계산기</h1><p>매달 얼마를 갚는지, 이자는 모두 얼마인지<br>iPhone · Android · 새 버전 준비 중</p></div></div>
+  <div class="shots">
+    <figure><img src="img/graph.jpg" alt="해마다 갚는 원금과 이자, 남은 대출 잔액 그래프" loading="lazy"><figcaption>원금과 이자 그래프</figcaption></figure>
+    <figure><img src="img/compare.jpg" alt="두 대출의 차이와 누적 이자 그래프" loading="lazy"><figcaption>두 대출의 차이</figcaption></figure>
+    <figure><img src="img/pdf.jpg" alt="PDF 계산서 미리보기" loading="lazy"><figcaption>PDF 계산서</figcaption></figure>
+  </div>
+  <div class="card">
+  <h2>입력하면 바로 계산</h2>
+  <p>대출 금액, 금리, 기간을 넣으면 월 상환금, 총이자, 총 상환금액이 바로 나옵니다. 원리금균등, 원금균등, 만기일시 상환을 지원합니다.</p>
+  <h2>저장하고 비교</h2>
+  <p>계산한 대출을 저장해 두고 두 개를 골라 비교하세요. 월 상환금과 총이자의 차이를 표와 누적 이자 그래프로 보여 줍니다.</p>
+  <h2>그래프, 표, PDF</h2>
+  <p>원금과 이자의 비중, 남은 잔액, 금리나 기간이 바뀔 때의 차이를 볼 수 있습니다. 전체 상환표와 계산식은 PDF로 만들어 인쇄하거나 공유할 수 있습니다.</p>
+  <h2>상황별 계산 도구</h2>
+  <p>매달 갚을 수 있는 돈으로 대출 한도 계산하기, 월 납입금으로 금리 찾기, 중도상환으로 아끼는 이자와 수수료 비교하기가 있습니다.</p>
+  <h2>기준금리와 대출 가이드</h2>
+  <p>코픽스, CD금리, 한국은행 기준금리를 기준 시점과 함께 보여 주고, 가산금리를 더해 바로 적용할 수 있습니다. 상환 방식과 금리, 대출 종류도 쉬운 말로 설명합니다.</p>
+  <p class="note">계산 결과는 참고용입니다. 실제 금액은 금융회사의 계산 방식, 우대금리, 수수료에 따라 다를 수 있습니다. 이 앱은 대출을 중개하거나 신청받지 않습니다.</p>
+  </div>
+  <div class="card" lang="en">
+  <h2>Loan interest calculator</h2>
+  <p>Work out monthly payments and total interest, save and compare loans, and export a full repayment schedule as a PDF. Results are estimates. The app does not offer or broker loans. The app is in Korean.</p>
+  </div>
+  <footer><a href="support/">고객 지원</a><a href="privacy/">개인정보 처리방침</a></footer>
+</main>
+</body>
+</html>
